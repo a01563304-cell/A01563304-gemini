@@ -28,12 +28,12 @@ SERVICE_ACCOUNT_FILE = os.getenv(
 
 DRIVE_FOLDER_ID = os.getenv(
     "GOOGLE_DRIVE_FOLDER_ID",
-    "1u8qfvAnrBLku8VN-399b-0flaAF7XUZc",
+    "1BPhYXDBiZ_ExeVfAVg_6jqqnJ0x22jys",
 )
 
 SPREADSHEET_ID = os.getenv(
     "GOOGLE_SHEETS_SPREADSHEET_ID",
-    "19BKG6k0h_axJ9v8xh08faGTgfhxqnryRQtX3s-HdH6s",
+    "1R4cdTVLji1ZqpkQycxI6IX3fJ-Ku-NxGBCEbiQwrA7E",
 )
 
 SHEET_NAME = os.getenv(
@@ -43,7 +43,7 @@ SHEET_NAME = os.getenv(
 
 GEMINI_API_KEY = os.getenv(
     "GEMINI_API_KEY",
-    "AIzaSyBkpH2QgQ4xzF7XM9Hp1S-bh_139eZuO_A",
+    "AIzaSyAqNB_wPApr-Mye5YCDVY3w2EKhNGVAHhI",
 )
 
 GEMINI_MODEL = os.getenv(
